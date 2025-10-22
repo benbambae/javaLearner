@@ -1,0 +1,151 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.flattened-pom.xml
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# Logs
+*.log
+logs/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# JVM Crash Logs
+hs_err_pid*
+replay_pid*
+
+# Secrets & Sensitive Data (NEVER commit these!)
+*.env
+.env
+.env.*
+application-secrets.yml
+application-secrets.properties
+secrets.yml
+secrets.properties
+keystore.jks
+*.key
+*.pem
+*.p12
+*.pfx
+mnemonic.txt
+private-keys/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.swp
+*.swo
+*.swn
+*~
+.*.swp
+.*.swo
+
+# Test Coverage Reports
+.coverage
+coverage/
+htmlcov/
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# JMH Benchmarks
+jmh-result.json
+jmh-result.csv
+
+# Java Flight Recorder
+*.jfr
+
+# Spring Boot
+spring-shell.log
+/target/
+
+# Docker
+docker-compose.override.yml
+
+# Node (if used for tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backup files
+*.bak
+*.backup
+*~.nib
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Personal notes (optional - comment out if you want to commit)
+# NOTES.md
+# TODO.md
